@@ -23,9 +23,8 @@ window.config = {
       summary:
         'A mobile printing studio built with React Native (Expo) to arrange and resize multiple images on a single page and print directly over Wi-Fi / IP (IPP).',
       appPageUrl: './any-print/',
-      downloadUrl:
-        'https://drive.usercontent.google.com/download?id=1It0MCW4uofreyL2nsz3LnAg4BpQbnoKt&export=download&confirm=t',
-      downloadLabel: 'Download APK (~72 MB)',
+      downloadUrl: '/downloads/Any_Print.apk',
+      downloadLabel: 'Download APK (17 MB)',
       highlights: [
         'Multi-image page canvas (A4, Letter, 4x6, 5x7, Legal) with snap guides & pinch resize',
         'Exact physical sizing in mm / cm / in + ID Card (85.6 x 54 mm) & Passport (35 x 45 mm) presets',

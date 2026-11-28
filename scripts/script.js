@@ -6,6 +6,19 @@
     return node;
   }
 
+  function buildDownloadLink(app, className) {
+    if (!app || !app.downloadUrl) return null;
+    var dl = el('a', className, app.downloadLabel || 'Download App');
+    dl.setAttribute('href', app.downloadUrl);
+    if (/^https?:\/\//i.test(app.downloadUrl)) {
+      dl.setAttribute('target', '_blank');
+      dl.setAttribute('rel', 'noopener noreferrer');
+    } else if (/\.apk$/i.test(app.downloadUrl)) {
+      dl.setAttribute('download', '');
+    }
+    return dl;
+  }
+
   function renderAppCard(app, viewMode) {
     var card = el('div', 'app-card' + (viewMode === 'compact' ? ' compact' : ''));
 
@@ -37,11 +50,8 @@
     openBtn.setAttribute('href', app.appPageUrl);
     actions.appendChild(openBtn);
 
-    if (app.downloadUrl) {
-      var dlBtn = el('a', 'btn', app.downloadLabel || 'Download');
-      dlBtn.setAttribute('href', app.downloadUrl);
-      dlBtn.setAttribute('target', '_blank');
-      dlBtn.setAttribute('rel', 'noopener noreferrer');
+    var dlBtn = buildDownloadLink(app, 'btn');
+    if (dlBtn) {
       actions.appendChild(dlBtn);
     }
 
@@ -225,11 +235,8 @@
         return a.id === appId;
       }) || apps[0];
 
-    if (app && app.downloadUrl) {
-      var dl = el('a', 'btn btn-primary', app.downloadLabel || 'Download App');
-      dl.setAttribute('href', app.downloadUrl);
-      dl.setAttribute('target', '_blank');
-      dl.setAttribute('rel', 'noopener noreferrer');
+    var dl = buildDownloadLink(app, 'btn btn-primary');
+    if (dl) {
       actionsEl.appendChild(dl);
     }
 
