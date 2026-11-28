@@ -1,0 +1,335 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: 'Cutive Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: #000000;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+#container {
+  padding: 36px 0 24px;
+  width: 540px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+#content {
+  padding: 0 20px;
+  margin: 0;
+}
+
+#face {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+#face img {
+  width: 220px;
+  height: 220px;
+  max-width: 68vw;
+  max-height: 68vw;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #000000;
+  display: inline-block;
+}
+
+#name {
+  text-align: center;
+}
+
+#name h1 {
+  margin: 0;
+  font-size: 34px;
+  font-weight: bold;
+  letter-spacing: -0.02em;
+}
+
+.handle {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #444444;
+}
+
+#desc {
+  text-align: center;
+  margin: 14px 0 0;
+}
+
+#desc-holder {
+  margin: 0;
+  font-size: 16px;
+}
+
+#sections {
+  padding: 40px 0 10px;
+}
+
+.section {
+  text-align: center;
+  padding: 40px 0;
+  border-bottom: 1px solid #000000;
+}
+
+.section:first-child {
+  border-top: 1px solid #000000;
+}
+
+.section h2 {
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+
+.section h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.section p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.section-item {
+  padding: 12px 0;
+}
+
+/* Apps display selector & cards */
+.app-display-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0 20px;
+  padding: 4px;
+  border: 1px solid #000000;
+}
+
+.app-display-btn {
+  font-family: inherit;
+  font-size: 13px;
+  background: transparent;
+  color: #000000;
+  border: none;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+.app-display-btn.active {
+  background: #000000;
+  color: #ffffff;
+}
+
+.apps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.app-card {
+  border: 1px solid #000000;
+  padding: 18px 16px;
+  text-align: center;
+}
+
+.app-card.compact {
+  padding: 12px 14px;
+}
+
+.app-meta {
+  font-size: 13px;
+  color: #444444;
+  margin-bottom: 8px;
+}
+
+.app-features-inline {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 4px;
+  font-size: 14px;
+}
+
+.app-features-inline li {
+  padding: 3px 0;
+}
+
+.app-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.btn {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 14px;
+  padding: 8px 16px;
+  border: 1px solid #000000;
+  background: #ffffff;
+  color: #000000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #000000;
+  color: #ffffff;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* Buy Me a Coffee block placed directly below the apps display section */
+.coffee-block {
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px dashed #cccccc;
+  text-align: center;
+}
+
+.coffee-note {
+  font-size: 13px;
+  color: #444444;
+  margin: 0 0 12px;
+}
+
+.coffee-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: #ffdd00;
+  color: #000000;
+  border: 1.5px solid #000000;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.coffee-btn:hover {
+  opacity: 1;
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 #000000;
+}
+
+.coffee-btn svg {
+  flex-shrink: 0;
+}
+
+/* Footer links matching reference site */
+#links {
+  padding: 28px 0 60px;
+}
+
+#links > ul {
+  list-style: none;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+}
+
+#links > ul > li {
+  display: inline-block;
+  margin: 4px 0;
+  padding: 0 12px;
+  border-right: 1px solid #000000;
+}
+
+#links > ul > li:last-child {
+  border-right: none;
+}
+
+/* Dedicated App Page (any-print/index.html) */
+.back-nav {
+  text-align: left;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.app-hero {
+  text-align: center;
+  padding-bottom: 4px;
+}
+
+.app-icon-box {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 14px;
+  border: 1.5px solid #000000;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-hero h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.app-hero .app-subtitle {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: #444444;
+}
+
+.app-hero .app-summary {
+  margin: 14px 0 0;
+  font-size: 15px;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  text-align: left;
+}
+
+.feature-list li {
+  padding: 10px 0;
+  border-bottom: 1px dotted #cccccc;
+  font-size: 14px;
+}
+
+.feature-list li:last-child {
+  border-bottom: none;
+}
+
+.feature-list strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.policy-text {
+  text-align: left;
+  font-size: 14px;
+}
+
+noscript > p {
+  color: #b91c1c;
+  text-align: center;
+  font-size: 14px;
+}

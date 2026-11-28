@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Any Print — Mobile Printing Studio</title>
+  <meta name="description" content="Any Print: arrange and resize multiple images on a single page and print directly over Wi-Fi / IP (IPP)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div id="container">
+    <div id="content">
+      <div class="back-nav">
+        <a href="../">← Back to profile</a>
+      </div>
+
+      <div class="app-hero">
+        <div class="app-icon-box" aria-hidden="true">
+          <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+        </div>
+        <h1>Any Print</h1>
+        <p class="app-subtitle">v1.0.0 · Android &amp; iOS / iPadOS · Direct Wi-Fi (IPP)</p>
+        <p class="app-summary">
+          A custom mobile printing studio built with React Native (Expo) to arrange and resize multiple images on a single page and print directly over a Wi-Fi / IP (IPP) connection to any compatible network printer.
+        </p>
+        <div class="app-actions" id="app-download-actions" data-app-id="any-print"></div>
+      </div>
+
+      <div id="sections">
+        <div class="section">
+          <h2>Key Features</h2>
+          <ul class="feature-list">
+            <li>
+              <strong>Multi-Image Page Canvas</strong>
+              Place multiple photos, documents, or ID scans on A4, Letter, 4x6 Photo, 5x7 Photo, or Legal pages (Portrait or Landscape) with snap guides, corner/edge resize handles, pinch zoom, and multi-page support.
+            </li>
+            <li>
+              <strong>Exact Physical Sizing (mm / cm / in)</strong>
+              Set exact width and height, lock aspect ratio, nudge by 5 mm, rotate 90°, duplicate items, switch Fit / Crop Fill / Stretch, or tap quick presets like ID Card (85.6 × 54.0 mm) and Passport (35 × 45 mm).
+            </li>
+            <li>
+              <strong>1-Tap Multi-Image Templates</strong>
+              Auto-arrange photos using 1-Up, 2-Up, 4-Up, 6-Up, 9-Up, ID Front + Back, or Passport 35×45 mm Grid (auto-tiles 8 copies from 1 photo).
+            </li>
+            <li>
+              <strong>Direct Wi-Fi / IP (IPP) Printing</strong>
+              Discovers IPP printers over mDNS or subnet scan, supports manual printer IP &amp; custom printer names, remembers printer identity across IP changes, and supports PDF, PWG Raster, JPEG, System Print / AirPrint, and Save / Share PDF.
+            </li>
+            <li>
+              <strong>Android Share Sheet Import</strong>
+              Share single or multiple images straight from your gallery or other apps directly onto the Any Print canvas.
+            </li>
+          </ul>
+
+          <div id="app-coffee-slot"></div>
+        </div>
+
+        <div class="section">
+          <h2>Privacy &amp; Permissions</h2>
+          <p class="policy-text">
+            Any Print processes your photos and PDF print layouts directly on your device. Local network and Wi-Fi permissions are used solely to discover and send jobs to printers on your local network. Photo library access is used only when you choose images to place on a print layout.
+          </p>
+          <p class="policy-text">
+            Any Print displays banner and optional rewarded ads via Google AdMob. No personal print documents are uploaded to external print servers.
+          </p>
+        </div>
+      </div>
+
+      <div id="links">
+        <ul>
+          <li><a href="../">profile</a></li>
+          <li><a href="https://github.com/Vinter-calls" target="_blank" rel="noopener noreferrer">github</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="../scripts/config.js"></script>
+  <script src="../scripts/script.js"></script>
+</body>
+</html>
