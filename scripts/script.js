@@ -225,16 +225,12 @@
         return a.id === appId;
       }) || apps[0];
 
-    if (app) {
-      if (app.downloadUrl) {
-        var dl = el('a', 'btn btn-primary', app.downloadLabel || 'Download App');
-        dl.setAttribute('href', app.downloadUrl);
-        dl.setAttribute('target', '_blank');
-        dl.setAttribute('rel', 'noopener noreferrer');
-        actionsEl.appendChild(dl);
-      } else {
-        actionsEl.appendChild(el('span', 'btn', 'Release link coming soon'));
-      }
+    if (app && app.downloadUrl) {
+      var dl = el('a', 'btn btn-primary', app.downloadLabel || 'Download App');
+      dl.setAttribute('href', app.downloadUrl);
+      dl.setAttribute('target', '_blank');
+      dl.setAttribute('rel', 'noopener noreferrer');
+      actionsEl.appendChild(dl);
     }
 
     var coffeeSlot = document.getElementById('app-coffee-slot');

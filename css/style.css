@@ -178,6 +178,10 @@ a:hover {
   margin-top: 14px;
 }
 
+.app-actions:empty {
+  display: none;
+}
+
 .btn {
   display: inline-block;
   font-family: inherit;
