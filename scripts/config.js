@@ -32,6 +32,17 @@ window.config = {
         'Direct Wi-Fi / IP (IPP) printer discovery, auto IP reconnect, PDF/PWG Raster/JPEG & Share Sheet import',
       ],
     },
+    {
+      id: 'lp-gurukulam',
+      name: 'LP Gurukulam',
+      version: '',
+      platform: '',
+      summary: 'Official page for the LP Gurukulam app.',
+      appPageUrl: './lp-gurukulam/',
+      downloadUrl: '',
+      downloadLabel: 'Download App',
+      highlights: [],
+    },
     // Add more apps here to showcase multiple apps on your profile:
     // {
     //   id: 'my-second-app',
@@ -82,6 +93,10 @@ window.config = {
     {
       label: 'any print',
       url: './any-print/',
+    },
+    {
+      label: 'lp gurukulam',
+      url: './lp-gurukulam/',
     },
   ],
 };
