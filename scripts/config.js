@@ -3,7 +3,7 @@
  * Edit your name, taglines, apps, Buy Me a Coffee URL, sections, and links here.
  */
 window.config = {
-  name: 'Amal',
+  name: 'V',
   handle: '@Vinter-calls',
   avatarUrl: 'https://avatars.githubusercontent.com/u/32697768?v=4',
   taglines: [
